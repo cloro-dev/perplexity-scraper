@@ -1,16 +1,16 @@
 # Perplexity Scraper
 
-[![Perplexity Scraper by cloro](https://github.com/cloro-dev/perplexity-scraper/blob/main/perplexity-scraper-hero-image.png)](https://cloro.dev/perplexity/?utm_source=github)
+> **Perplexity scraper is discontinued.** Perplexity blocks access for logged-out sessions. Requests to `/v1/monitor/perplexity` and async tasks with `taskType` `PERPLEXITY` fail with a `400` (`MODEL_UNAVAILABLE`) and cost no credits. The [providers guide](https://cloro.com/docs/guides/providers#unsupported-providers) has the details.
 
-[![cloro](https://img.shields.io/badge/Powered%20by-cloro-blue?style=for-the-badge)](https://cloro.dev/)
+[![Perplexity Scraper by cloro](https://github.com/cloro-dev/perplexity-scraper/blob/main/perplexity-scraper-hero-image.png)](https://cloro.com/perplexity/?utm_source=github)
 
-The [Perplexity scraper](https://cloro.dev/perplexity/?utm_source=github) by cloro is an API that returns the Perplexity answers and sources its UI shows, as structured JSON: the answer text and markdown, every cited web source with position and label, the related queries Perplexity suggests, and the search-model queries it ran to build the answer.
+[![cloro](https://img.shields.io/badge/Powered%20by-cloro-blue?style=for-the-badge)](https://cloro.com/)
 
-> **Perplexity scraper is discontinued.** Perplexity blocks access for logged-out sessions. Requests to `/v1/monitor/perplexity` and async tasks with `taskType` `PERPLEXITY` fail with a `400` (`MODEL_UNAVAILABLE`) and cost no credits. The [providers guide](https://cloro.dev/docs/guides/providers#unsupported-providers) has the details.
+The [Perplexity scraper](https://cloro.com/perplexity/?utm_source=github) by cloro was an API that returned the Perplexity answers and sources its UI shows, as structured JSON: the answer text and markdown, every cited web source with position and label, the related queries Perplexity suggests, and the search-model queries it ran to build the answer.
 
 ## How do you scrape Perplexity?
 
-1. Get an API key at [cloro.dev](https://cloro.dev/?utm_source=github&utm_medium=readme).
+1. Get an API key at [cloro.com](https://cloro.com/?utm_source=github&utm_medium=readme).
 2. POST a prompt to `https://api.cloro.dev/v1/monitor/perplexity`.
 3. Read the parsed fields from the JSON response.
 
@@ -45,7 +45,7 @@ curl -X POST https://api.cloro.dev/v1/monitor/perplexity \
   -d '{"prompt": "best SERP API for rank tracking", "country": "US"}'
 ```
 
-Node.js and async/webhook examples are in the [endpoint documentation](https://cloro.dev/docs/api-reference/endpoint/monitor-perplexity).
+Node.js and async/webhook examples are in the [endpoint documentation](https://cloro.com/docs/api-reference/endpoint/monitor-perplexity).
 
 ### Request parameters
 
@@ -86,7 +86,7 @@ Alongside `text` and `markdown`:
 5. **`videos`**, **`images`**, **`places`**, **`hotels`** and **`shopping_cards`**: media, local and product blocks, filled when the answer carries them.
 6. **`rawResponse`**: the unparsed upstream payload.
 
-Full field-level schemas are in the [endpoint reference](https://cloro.dev/docs/api-reference/endpoint/monitor-perplexity).
+Full field-level schemas are in the [endpoint reference](https://cloro.com/docs/api-reference/endpoint/monitor-perplexity).
 
 ## Use cases
 
@@ -115,13 +115,13 @@ Yes, via `country` and `state`. Answers and cited sources differ by region on lo
 
 ## Learn more
 
-- **Endpoint reference:** [cloro.dev/docs](https://cloro.dev/docs/api-reference/endpoint/monitor-perplexity)
-- **Product page:** [cloro.dev/perplexity](https://cloro.dev/perplexity/)
+- **Endpoint reference:** [cloro.com/docs](https://cloro.com/docs/api-reference/endpoint/monitor-perplexity)
+- **Product page:** [cloro.com/perplexity](https://cloro.com/perplexity/)
 
 ## Other cloro scrapers
 
-[AI Mode](https://cloro.dev/ai-mode/) · [AI Overview](https://cloro.dev/ai-overview/) · [ChatGPT](https://cloro.dev/chatgpt/) · [Gemini](https://cloro.dev/gemini/) · [Google Search](https://cloro.dev/google-search/) · [Google News](https://cloro.dev/google-news/)
+[AI Mode](https://cloro.com/ai-mode/) · [AI Overview](https://cloro.com/ai-overview/) · [ChatGPT](https://cloro.com/chatgpt/) · [Gemini](https://cloro.com/gemini/) · [Google Search](https://cloro.com/google-search/) · [Google News](https://cloro.com/google-news/)
 
 ## Contact us
 
-Questions or support: [ask the docs AI assistant](https://cloro.dev/docs/?assistant).
+Questions or support: [ask the docs AI assistant](https://cloro.com/docs/?assistant).
